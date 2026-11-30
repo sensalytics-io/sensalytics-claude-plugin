@@ -1,0 +1,25 @@
+{
+  "name": "sensalytics",
+  "version": "1.0.0",
+  "description": "Access daily visitor counts and current occupancy for locations connected to sensalytics.",
+  "author": {
+    "name": "sensalytics GmbH",
+    "email": "contact@sensalytics.io",
+    "url": "https://sensalytics.io"
+  },
+  "homepage": "https://sensalytics.io",
+  "license": "Proprietary",
+  "keywords": [
+    "people counting",
+    "footfall",
+    "retail analytics",
+    "in-store analytics",
+    "occupancy"
+  ],
+  "privacyPolicyUrl": "https://www.sensalytics.io/en/portal-datenschutz",
+  "displayName": "sensalytics",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://sensalytics.io",
+  "supportUrl": "https://www.sensalytics.io/en/kontakt",
+  "termsOfServiceUrl": "https://www.sensalytics.io/en/nutzungsbedingungen-ki-plugins"
+}

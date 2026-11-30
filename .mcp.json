@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sensalytics": {
+      "type": "http",
+      "url": "https://portal.sensalytics.io/app/mcp"
+    }
+  }
+}
