@@ -1,0 +1,1 @@
+# sensalytics-claude-plugin
