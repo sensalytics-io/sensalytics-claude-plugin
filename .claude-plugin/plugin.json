@@ -16,9 +16,5 @@
     "in-store analytics",
     "occupancy"
   ],
-  "privacyPolicyUrl": "https://www.sensalytics.io/en/portal-datenschutz",
-  "displayName": "sensalytics",
-  "documentationUrl": "https://sensalytics.io",
-  "supportUrl": "https://www.sensalytics.io/en/kontakt",
-  "termsOfServiceUrl": "https://www.sensalytics.io/en/nutzungsbedingungen-ki-plugins"
+  "displayName": "sensalytics"
 }
