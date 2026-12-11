@@ -9,6 +9,7 @@
   },
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://sensalytics.io",
+  "privacyPolicyUrl": "https://www.sensalytics.io/en/portal-datenschutz",
   "license": "Proprietary",
   "keywords": [
     "people counting",
